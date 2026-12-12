@@ -40,7 +40,7 @@ export default function LocationMicrosite() {
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
         <span className="inline-block bg-amber-500 text-slate-950/20 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
-          {location.region} â€¢ {location.postcodes}
+          {location.region}  {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
@@ -50,7 +50,7 @@ export default function LocationMicrosite() {
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
           nut removal delivered straight to your vehicle in{" "}
           <strong>{location.name}</strong> ({location.postcodes}) and along{" "}
-          <strong>{location.keyRoads}</strong>. Average arrival in 45â€“60 minutes.
+          <strong>{location.keyRoads}</strong>. Average arrival in 45 - 60 minutes.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
@@ -116,8 +116,8 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          Â© {new Date().getFullYear()} Call Mobile Tyres â€¢{" "}
-          callmobiletyres.co.uk â€¢ 24/7 Dispatch: 0131 381 8852
+          (c) {new Date().getFullYear()} Call Mobile Tyres {" "}
+          callmobiletyres.co.uk  24/7 Dispatch: 0131 381 8852
         </p>
       </footer>
     </div>
