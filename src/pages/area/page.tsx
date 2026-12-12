@@ -8,7 +8,7 @@ export default function AreaPage() {
 
   if (!area) return <NotFound />;
 
-  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
+  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.callmobiletyres.co.uk";
 
   const schema = {
     "@context": "https://schema.org",
@@ -22,7 +22,7 @@ export default function AreaPage() {
       {
         "@type": "AutoRepair",
         "@id": `${SITE_URL}/#localbusiness`,
-        "name": `Express Fit Mobile Tyres â€” ${area.name}`,
+        "name": `Call Mobile Tyres Ã¢â‚¬â€ ${area.name}`,
         "description": area.description,
         "telephone": area.phone,
         "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
@@ -46,7 +46,7 @@ export default function AreaPage() {
           "@type": "City",
           "name": area.name,
         },
-        "priceRange": "Â£Â£",
+        "priceRange": "Ã‚Â£Ã‚Â£",
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Mobile Tyre Services in ${area.name}`,
@@ -78,7 +78,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Nicola Fraser" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
+            "reviewBody": "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on Ã¢â‚¬â€ nearly Ã‚Â£60 cheaper than Kwik Fit.",
             "datePublished": "2026-07-09"
           },
           {
@@ -145,7 +145,7 @@ export default function AreaPage() {
       </script>
 
       {/* Hero */}
-      <section className="relative w-full bg-gray-950 pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-20">
           <img
             src={area.image}
@@ -175,7 +175,7 @@ export default function AreaPage() {
           <div className="flex flex-col sm:flex-row gap-3">
             <a
               href={`tel:${area.phone.replace(/\s/g, "")}`}
-              className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-amber-500 text-slate-950 hover:bg-amber-400 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
               Call {area.phone}
@@ -197,7 +197,7 @@ export default function AreaPage() {
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16">
             {/* Main content */}
             <div className="lg:col-span-3">
-              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-red-500 mb-3">
+              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-amber-400 mb-3">
                 Mobile Tyre Fitting in {area.name}
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
@@ -215,9 +215,9 @@ export default function AreaPage() {
                 {area.services.map((s) => (
                   <div
                     key={s}
-                    className="flex items-center gap-3 bg-gray-50 rounded-lg px-4 py-3"
+                    className="flex items-center gap-3 bg-gray-50 rounded-full px-4 py-3"
                   >
-                    <div className="w-8 h-8 flex items-center justify-center bg-red-600 rounded-full shrink-0">
+                    <div className="w-8 h-8 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full shrink-0">
                       <i className="ri-check-line text-white text-sm"></i>
                     </div>
                     <span className="text-sm text-gray-700">{s}</span>
@@ -260,7 +260,7 @@ export default function AreaPage() {
 
               {/* FAQs */}
               <h3 className="text-xl font-bold text-gray-900 mb-5">
-                Frequently Asked Questions â€” {area.name}
+                Frequently Asked Questions Ã¢â‚¬â€ {area.name}
               </h3>
               <div className="flex flex-col gap-4">
                 {area.faqs.map((faq, i) => (
@@ -290,7 +290,7 @@ export default function AreaPage() {
                 <div className="flex flex-col gap-3">
                   <a
                     href={`tel:${area.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-3 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-5 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
+                    className="flex items-center gap-3 bg-amber-500 text-slate-950 hover:bg-amber-400 text-white text-sm font-semibold px-5 py-3 rounded-full transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <i className="ri-phone-line"></i>
                     {area.phone}
@@ -318,7 +318,7 @@ export default function AreaPage() {
                       key={n}
                       className="text-xs text-gray-600 bg-white border border-gray-200 px-3 py-1.5 rounded-md"
                     >
-                      <i className="ri-map-pin-line text-red-500 mr-1"></i>
+                      <i className="ri-map-pin-line text-amber-400 mr-1"></i>
                       {n}
                     </span>
                   ))}
@@ -330,7 +330,7 @@ export default function AreaPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">
                   Population Served
                 </h3>
-                <p className="text-2xl font-bold text-red-600">{area.population}</p>
+                <p className="text-2xl font-bold text-amber-600">{area.population}</p>
                 <p className="text-xs text-gray-500 mt-1">people across the area</p>
               </div>
 
@@ -341,8 +341,8 @@ export default function AreaPage() {
                 </h3>
                 <div className="flex flex-col gap-3">
                   <div className="flex items-start gap-2 text-sm text-gray-600">
-                    <i className="ri-map-pin-line text-red-500 mt-0.5"></i>
-                    <span>24/7 Mobile Service – Edinburgh & The Lothians</span>
+                    <i className="ri-map-pin-line text-amber-400 mt-0.5"></i>
+                    <span>24/7 Mobile Service â€“ Edinburgh & The Lothians</span>
                   </div>
                 </div>
               </div>
@@ -374,7 +374,7 @@ export default function AreaPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 </div>
                 <div className="p-4">
-                  <h3 className="text-base font-bold text-gray-900 group-hover:text-red-600 transition-colors">
+                  <h3 className="text-base font-bold text-gray-900 group-hover:text-amber-600 transition-colors">
                     {ra.name}
                   </h3>
                   <p className="text-sm text-gray-500 mt-1 line-clamp-2">{ra.excerpt}</p>

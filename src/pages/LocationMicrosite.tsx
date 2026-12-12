@@ -1,4 +1,4 @@
-﻿import { useEffect } from "react";
+import { useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { locationMicrosites } from "../data/locations";
 
@@ -14,37 +14,37 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Express Fit Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Call Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Express Fit Mobile Tyres on 0131 381 2432.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Call Mobile Tyres on 0131 381 8852.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
   }, [location]);
 
   return (
-    <div className="min-h-screen bg-gray-950 text-white">
-      <header className="sticky top-0 z-50 bg-gray-900/95 border-b border-gray-800 px-4 py-3">
+    <div className="min-h-screen bg-slate-950 text-white">
+      <header className="sticky top-0 z-50 bg-slate-900/95 border-b border-slate-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            Express Fit <span className="text-red-500">Mobile Tyres</span>
+            Call <span className="text-amber-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01313812432"
-            className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-lg text-sm sm:text-base"
+            href="tel:01313818852"
+            className="bg-amber-500 text-slate-950 hover:bg-amber-400 text-white font-bold px-4 py-2 rounded-full text-sm sm:text-base"
           >
-            Call 24/7: 0131 381 2432
+            Call 24/7: 0131 381 8852
           </a>
         </div>
       </header>
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
-        <span className="inline-block bg-red-600/20 text-red-400 border border-red-500/30 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
+        <span className="inline-block bg-amber-500 text-slate-950/20 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
           {location.region} â€¢ {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
-          <span className="text-red-500">{location.name}</span>
+          <span className="text-amber-400">{location.name}</span>
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg mb-8">
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
@@ -54,14 +54,14 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313812432"
-            className="bg-red-600 hover:bg-red-500 text-white font-bold px-8 py-4 rounded-lg text-lg"
+            href="tel:01313818852"
+            className="bg-amber-500 text-slate-950 hover:bg-amber-400 text-white font-bold px-8 py-4 rounded-full text-lg"
           >
-            Call Now: 0131 381 2432
+            Call Now: 0131 381 8852
           </a>
           <Link
             to="/#quote"
-            className="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-8 py-4 rounded-lg text-lg border border-gray-700"
+            className="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-8 py-4 rounded-full text-lg border border-gray-700"
           >
             Get a Fast Online Quote
           </Link>
@@ -89,7 +89,7 @@ export default function LocationMicrosite() {
         ].map((service) => (
           <div
             key={service.title}
-            className="bg-gray-900 border border-gray-800 p-6 rounded-xl"
+            className="bg-slate-900 border border-slate-800 p-6 rounded-xl"
           >
             <h2 className="font-bold text-lg mb-2 text-white">{service.title}</h2>
             <p className="text-gray-400 text-sm">{service.desc}</p>
@@ -97,7 +97,7 @@ export default function LocationMicrosite() {
         ))}
       </section>
 
-      <section className="max-w-6xl mx-auto px-4 py-12 border-t border-gray-800">
+      <section className="max-w-6xl mx-auto px-4 py-12 border-t border-slate-800">
         <h3 className="text-xl font-bold mb-4">
           Nearby {location.region} Mobile Tyre Microsites
         </h3>
@@ -106,7 +106,7 @@ export default function LocationMicrosite() {
             <Link
               key={item.slug}
               to={`/mobile-tyre-fitting-${item.slug}`}
-              className="bg-gray-900 hover:bg-gray-800 border border-gray-800 px-3 py-2 rounded-lg text-sm text-gray-300 hover:text-white transition"
+              className="bg-slate-900 hover:bg-gray-800 border border-slate-800 px-3 py-2 rounded-full text-sm text-gray-300 hover:text-white transition"
             >
               Mobile Tyres {item.name}
             </Link>
@@ -114,10 +114,10 @@ export default function LocationMicrosite() {
         </div>
       </section>
 
-      <footer className="border-t border-gray-800 py-8 text-center text-gray-500 text-sm px-4">
+      <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          Â© {new Date().getFullYear()} Express Fit Mobile Tyres â€¢{" "}
-          expressfitmobiletyres.co.uk â€¢ 24/7 Dispatch: 0131 381 2432
+          Â© {new Date().getFullYear()} Call Mobile Tyres â€¢{" "}
+          callmobiletyres.co.uk â€¢ 24/7 Dispatch: 0131 381 8852
         </p>
       </footer>
     </div>

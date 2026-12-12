@@ -29,7 +29,7 @@ export default function ArticlesPage() {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative w-full bg-gray-950 pt-32 pb-16 overflow-hidden">
+      <section className="relative w-full bg-slate-950 pt-32 pb-16 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <img
             src="https://readdy.ai/api/search-image?query=UK%20road%20motorway%20aerial%20view%20night%20city%20lights%20motion%20blur%20tyres%20vehicles%20cinematic%20dark%20moody%20photorealistic&width=1000&height=357&seq=artherob&orientation=landscape"
@@ -39,7 +39,7 @@ export default function ArticlesPage() {
         </div>
         <div className="relative max-w-7xl mx-auto px-6 md:px-10 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <Link to="/" className="text-gray-400 hover:text-red-400 text-sm transition-colors">Home</Link>
+            <Link to="/" className="text-gray-400 hover:text-amber-300 text-sm transition-colors">Home</Link>
             <i className="ri-arrow-right-s-line text-gray-600 text-sm"></i>
             <span className="text-gray-300 text-sm">Articles</span>
           </div>
@@ -64,7 +64,7 @@ export default function ArticlesPage() {
                   onClick={() => setActiveCategory(cat)}
                   className={`text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap cursor-pointer transition-all ${
                     activeCategory === cat
-                      ? "bg-red-600 text-white"
+                      ? "bg-amber-500 text-slate-950 text-white"
                       : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                   }`}
                 >
@@ -112,7 +112,7 @@ export default function ArticlesPage() {
               <p className="text-gray-500 text-sm">No articles found for your search.</p>
               <button
                 onClick={() => { setSearchQuery(""); setActiveCategory("All"); }}
-                className="mt-4 text-xs text-red-600 hover:text-red-700 font-semibold cursor-pointer whitespace-nowrap"
+                className="mt-4 text-xs text-amber-600 hover:text-red-700 font-semibold cursor-pointer whitespace-nowrap"
               >
                 Clear filters
               </button>
@@ -122,23 +122,23 @@ export default function ArticlesPage() {
       </main>
 
       {/* CTA Banner */}
-      <section className="w-full bg-red-600 py-12">
+      <section className="w-full bg-amber-500 text-slate-950 py-12">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Need a Tyre Fitted Today?</h2>
-          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside — anywhere in Edinburgh and Central Scotland. Same-day service available.</p>
+          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside â€” anywhere in Edinburgh and Central Scotland. Same-day service available.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               to="/#contact"
-              className="bg-white text-red-600 font-bold text-sm px-6 py-3 rounded-full hover:bg-red-50 transition-colors whitespace-nowrap cursor-pointer"
+              className="bg-white text-amber-600 font-bold text-sm px-6 py-3 rounded-full hover:bg-amber-50 transition-colors whitespace-nowrap cursor-pointer"
             >
               Book a Fitting
             </Link>
             <a
-              href="tel:0131 381 2432"
-              className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-full hover:bg-red-700 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
+              href="tel:0131 381 8852"
+              className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-full hover:bg-amber-400 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line"></i>
-              0131 381 2432
+              0131 381 8852
             </a>
           </div>
         </div>

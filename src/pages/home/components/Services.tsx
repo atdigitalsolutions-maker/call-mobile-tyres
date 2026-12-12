@@ -2,7 +2,7 @@ const services = [
   {
     title: "Emergency Roadside Fitting",
     description:
-      "Broken down or suffered a blowout? Our rapid-response team reaches you fast — wherever you are across Edinburgh and Central Scotland.",
+      "Broken down or suffered a blowout? Our rapid-response team reaches you fast â€” wherever you are across Edinburgh and Central Scotland.",
     icon: "ri-roadster-line",
     features: ["Available 7 days a week", "Rapid response dispatch", "All major roads covered"],
   },
@@ -50,13 +50,13 @@ export default function Services() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div>
-            <span className="inline-block bg-red-50 text-red-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full mb-4">
+            <span className="inline-block bg-amber-50 text-amber-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full mb-4">
               What We Do
             </span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
               Mobile Tyre Services
               <br />
-              <span className="text-red-500">Across Edinburgh &amp; Central Scotland</span>
+              <span className="text-amber-400">Across Edinburgh &amp; Central Scotland</span>
             </h2>
           </div>
           <p className="text-gray-500 text-base max-w-sm leading-relaxed md:text-right">
@@ -69,10 +69,10 @@ export default function Services() {
           {services.map((service) => (
             <div
               key={service.title}
-              className="group bg-gray-50 hover:bg-red-600 transition-colors duration-300 rounded-2xl p-7 flex flex-col gap-4 cursor-pointer"
+              className="group bg-gray-50 hover:bg-amber-500 text-slate-950 transition-colors duration-300 rounded-2xl p-7 flex flex-col gap-4 cursor-pointer"
             >
               <div className="w-12 h-12 flex items-center justify-center bg-red-100 group-hover:bg-white/20 rounded-xl transition-colors">
-                <i className={`${service.icon} text-red-600 group-hover:text-white text-xl transition-colors`}></i>
+                <i className={`${service.icon} text-amber-600 group-hover:text-white text-xl transition-colors`}></i>
               </div>
               <h3 className="text-lg font-bold text-gray-900 group-hover:text-white transition-colors">
                 {service.title}
@@ -83,7 +83,7 @@ export default function Services() {
               <ul className="flex flex-col gap-1.5 mt-1">
                 {service.features.map((f) => (
                   <li key={f} className="flex items-center gap-2 text-xs text-gray-400 group-hover:text-white/70 transition-colors">
-                    <i className="ri-checkbox-circle-line text-red-400 group-hover:text-white/80 transition-colors"></i>
+                    <i className="ri-checkbox-circle-line text-amber-300 group-hover:text-white/80 transition-colors"></i>
                     {f}
                   </li>
                 ))}

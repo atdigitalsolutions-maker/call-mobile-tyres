@@ -1,7 +1,7 @@
 const pricing = [
   {
     title: "Standard",
-    price: "£49",
+    price: "Â£49",
     per: "per tyre",
     desc: "Great for everyday cars and straightforward replacements.",
     features: [
@@ -15,7 +15,7 @@ const pricing = [
   },
   {
     title: "Performance",
-    price: "£69",
+    price: "Â£69",
     per: "per tyre",
     desc: "For performance vehicles, wider tyres and specialist brands.",
     features: [
@@ -48,7 +48,7 @@ export default function Pricing() {
     <section id="pricing" className="w-full bg-white py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="text-center mb-14">
-          <span className="inline-block bg-red-50 text-red-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full mb-4">
+          <span className="inline-block bg-amber-50 text-amber-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full mb-4">
             Pricing
           </span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
@@ -65,7 +65,7 @@ export default function Pricing() {
               key={plan.title}
               className={`rounded-2xl p-8 flex flex-col gap-5 relative ${
                 plan.highlight
-                  ? "bg-red-600 text-white"
+                  ? "bg-amber-500 text-slate-950 text-white"
                   : "bg-stone-50 text-gray-900"
               }`}
             >
@@ -94,7 +94,7 @@ export default function Pricing() {
               <ul className="flex flex-col gap-2.5 flex-1">
                 {plan.features.map((f) => (
                   <li key={f} className={`flex items-center gap-2.5 text-sm ${plan.highlight ? "text-white/85" : "text-gray-600"}`}>
-                    <i className={`ri-checkbox-circle-line flex-shrink-0 ${plan.highlight ? "text-white" : "text-red-500"}`}></i>
+                    <i className={`ri-checkbox-circle-line flex-shrink-0 ${plan.highlight ? "text-white" : "text-amber-400"}`}></i>
                     {f}
                   </li>
                 ))}
@@ -108,8 +108,8 @@ export default function Pricing() {
                 }}
                 className={`w-full text-center font-semibold text-sm py-3.5 rounded-xl cursor-pointer whitespace-nowrap transition-colors ${
                   plan.highlight
-                    ? "bg-white text-red-600 hover:bg-red-50"
-                    : "bg-red-600 text-white hover:bg-red-700"
+                    ? "bg-white text-amber-600 hover:bg-amber-50"
+                    : "bg-amber-500 text-slate-950 text-white hover:bg-amber-400"
                 }`}
               >
                 Book Now

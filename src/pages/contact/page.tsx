@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.callmobiletyres.co.uk";
 
 const location = {
   name: "Edinburgh Depot",
   address: "Edinburgh & The Lothians",
   city: "Edinburgh",
   postcode: "",
-  phone: "0131 381 2432",
+  phone: "0131 381 8852",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
@@ -17,8 +17,8 @@ const contactCards = [
   {
     icon: "ri-phone-line",
     title: "Call Us",
-    lines: ["0131 381 2432"],
-    action: "tel:0131 381 2432",
+    lines: ["0131 381 8852"],
+    action: "tel:0131 381 8852",
     actionText: "Call Now",
   },
   {
@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `Express Fit Mobile Tyres`,
+      name: `Call Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,
@@ -64,7 +64,7 @@ const schema = {
           closes: "23:59",
         },
       ],
-      priceRange: "Â£Â£",
+      priceRange: "Ã‚Â£Ã‚Â£",
       areaServed: [
         {
           "@type": "City",
@@ -118,7 +118,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Nicola Fraser" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on â€” nearly Â£60 cheaper than Kwik Fit.",
+          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on Ã¢â‚¬â€ nearly Ã‚Â£60 cheaper than Kwik Fit.",
           datePublished: "2026-07-09",
         },
         {
@@ -159,7 +159,7 @@ export default function ContactPage() {
       </script>
 
       {/* Hero */}
-      <section className="relative w-full bg-gray-950 pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
             src="https://readdy.ai/api/search-image?query=Close%20up%20of%20professional%20tyre%20fitting%20equipment%20in%20a%20modern%20automotive%20workshop%2C%20red%20hydraulic%20lift%20and%20tyre%20changer%20machine%2C%20clean%20organised%20workspace%2C%20warm%20overhead%20lighting%2C%20muted%20earth%20tones%2C%20professional%20commercial%20photography%20style%2C%20shallow%20depth%20of%20field&width=1000&height=357&seq=conthero&orientation=landscape"
@@ -180,7 +180,7 @@ export default function ContactPage() {
             Get In Touch
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
-            Whether you need a quote, want to book a fitting, or have a question about our services â€” we are here to help. Give us a call and speak directly to our team.
+            Whether you need a quote, want to book a fitting, or have a question about our services Ã¢â‚¬â€ we are here to help. Give us a call and speak directly to our team.
           </p>
         </div>
       </section>
@@ -194,7 +194,7 @@ export default function ContactPage() {
                 key={card.title}
                 className="bg-white rounded-xl border border-gray-100 p-6 md:p-7 hover:shadow-lg transition-shadow"
               >
-                <div className="w-11 h-11 flex items-center justify-center bg-red-600 rounded-full mb-4">
+                <div className="w-11 h-11 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full mb-4">
                   <i className={`${card.icon} text-white text-lg`}></i>
                 </div>
                 <h3 className="text-base font-bold text-gray-900 mb-3">{card.title}</h3>
@@ -206,7 +206,7 @@ export default function ContactPage() {
                 {card.action && (
                   <a
                     href={card.action}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-red-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
                   >
                     {card.actionText}
                     <i className="ri-arrow-right-line"></i>
@@ -222,7 +222,7 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center mb-12">
-            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-red-500 mb-3">
+            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-amber-400 mb-3">
               Our Depot
             </span>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
@@ -252,16 +252,16 @@ export default function ContactPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">{location.name}</h3>
                 <div className="flex flex-col gap-1.5 text-sm text-gray-600 mb-5">
                   <div className="flex items-start gap-2">
-                    <i className="ri-map-pin-line text-red-500 mt-0.5"></i>
+                    <i className="ri-map-pin-line text-amber-400 mt-0.5"></i>
                     <span>
                       {location.address}<br />{location.city}, {location.postcode}
                     </span>
                   </div>
                   <a
                     href={`tel:${location.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-2 hover:text-red-600 transition-colors cursor-pointer"
+                    className="flex items-center gap-2 hover:text-amber-600 transition-colors cursor-pointer"
                   >
-                    <i className="ri-phone-line text-red-500"></i>
+                    <i className="ri-phone-line text-amber-400"></i>
                     {location.phone}
                   </a>
                 </div>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                     href={location.mapUrl}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-red-600 hover:text-red-700 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 hover:text-red-700 transition-colors cursor-pointer"
                   >
                     <i className="ri-direction-line"></i>
                     Get Directions
@@ -294,7 +294,7 @@ export default function ContactPage() {
             Love Our Service? Let Others Know!
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto mb-3">
-            Your review helps fellow Glaswegians find a reliable mobile tyre fitter â€” and it means the world to our small team.
+            Your review helps fellow Glaswegians find a reliable mobile tyre fitter Ã¢â‚¬â€ and it means the world to our small team.
           </p>
 
           {/* Star display */}
@@ -325,7 +325,7 @@ export default function ContactPage() {
       </section>
 
       {/* Emergency CTA */}
-      <section className="w-full py-14 md:py-20 bg-red-600">
+      <section className="w-full py-14 md:py-20 bg-amber-500 text-slate-950">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-full mx-auto mb-5">
             <i className="ri-phone-line text-white text-2xl"></i>
@@ -339,11 +339,11 @@ export default function ContactPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="tel:0131 381 2432"
-              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-red-600 text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
+              href="tel:0131 381 8852"
+              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-amber-600 text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0131 381 2432
+              0131 381 8852
             </a>
           </div>
         </div>

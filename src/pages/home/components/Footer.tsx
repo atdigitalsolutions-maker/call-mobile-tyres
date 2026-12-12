@@ -38,21 +38,21 @@ const citationLinks = [
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-gray-950 pt-16 pb-8">
+    <footer className="w-full bg-slate-950 pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 pb-12 border-b border-white/10">
           {/* Left */}
           <div>
             <div className="flex items-center gap-2 mb-5">
-              <div className="w-8 h-8 flex items-center justify-center bg-red-600 rounded-full">
+              <div className="w-8 h-8 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full">
                 <i className="ri-car-line text-white text-base"></i>
               </div>
               <span className="text-lg font-bold text-white">
-                Slick<span className="text-red-500">Mobile</span>Tyres
+                Slick<span className="text-amber-400">Mobile</span>Tyres
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you Ã¢â‚¬â€ home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
@@ -73,7 +73,7 @@ export default function Footer() {
                     <li key={link.label}>
                       <a
                         href={link.href}
-                        className="text-gray-400 hover:text-red-400 text-sm transition-colors cursor-pointer"
+                        className="text-gray-400 hover:text-amber-300 text-sm transition-colors cursor-pointer"
                       >
                         {link.label}
                       </a>
@@ -89,14 +89,14 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Express Fit Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} Call Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a
                 href="https://www.facebook.com/profile.php?id=61571859642813"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-red-400 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
                 aria-label="Facebook"
               >
                 <i className="ri-facebook-fill"></i>
@@ -105,7 +105,7 @@ export default function Footer() {
                 href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-red-400 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
                 aria-label="Google Maps"
               >
                 <i className="ri-map-pin-fill"></i>
