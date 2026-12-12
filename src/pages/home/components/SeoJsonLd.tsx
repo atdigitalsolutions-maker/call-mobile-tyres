@@ -15,13 +15,13 @@ const schemas = [
     "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
     "areaServed": [
       { "@type": "City", "name": "Edinburgh" },
-      { "@type": "City", "name": "Paisley" },
-      { "@type": "City", "name": "East Kilbride" },
-      { "@type": "City", "name": "Cumbernauld" },
-      { "@type": "City", "name": "Hamilton" },
-      { "@type": "City", "name": "Motherwell" },
-      { "@type": "City", "name": "Coatbridge" },
-      { "@type": "City", "name": "Airdrie" }
+      { "@type": "City", "name": "Livingston" },
+      { "@type": "City", "name": "Bathgate" },
+      { "@type": "City", "name": "Linlithgow" },
+      { "@type": "City", "name": "Broxburn" },
+      { "@type": "City", "name": "Dalkeith" },
+      { "@type": "City", "name": "Bonnyrigg" },
+      { "@type": "City", "name": "Penicuik" }
     ],
     "address": {
       "@type": "PostalAddress",
@@ -137,7 +137,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Craig Bowman" },
         "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Good solid service. Came out to Rutherglen within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted, but the alternative is absolutely fine.",
+        "reviewBody": "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted, but the alternative is absolutely fine.",
         "datePublished": "2026-07-01"
       },
       {
@@ -163,7 +163,7 @@ const schemas = [
         "name": "How quickly can you reach my location in Edinburgh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We typically arrive within 2 hours of your booking. From our Edinburgh depot on Station Road in Edinburgh, we cover the entire Greater Edinburgh area including Paisley, East Kilbride, Cumbernauld, Hamilton, Motherwell, Coatbridge and Airdrie."
+          "text": "We typically arrive within 2 hours of your booking. From our Edinburgh depot on Station Road in Edinburgh, we cover the entire Greater Edinburgh area including Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg and Penicuik."
         }
       },
       {
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Edinburgh do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Edinburgh  -  City Centre, West End, East End, South Side and North Edinburgh  -  plus Paisley, East Kilbride, Cumbernauld, Hamilton, Motherwell, Coatbridge, Airdrie and across Central Scotland."
+          "text": "We cover all of Edinburgh  -  City Centre, West End, East End, South Side and Portobello  -  plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Scotland."
         }
       },
       {

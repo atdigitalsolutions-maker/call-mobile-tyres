@@ -25,7 +25,7 @@ const googleReviews = [
   },
   {
     name: "Margaret Docherty",
-    location: "Bearsden, Edinburgh",
+    location: "North Berwick, Edinburgh",
     rating: 5,
     date: "2 months ago",
     text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
@@ -33,10 +33,10 @@ const googleReviews = [
   },
   {
     name: "Craig Bowman",
-    location: "Rutherglen, Edinburgh",
+    location: "Tranent, Edinburgh",
     rating: 4,
     date: "1 month ago",
-    text: "Good solid service. Came out to Rutherglen within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
+    text: "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
     initials: "CB",
   },
   {

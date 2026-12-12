@@ -10,9 +10,9 @@ const HOME = {
   title:
     "Call Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Call Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Paisley, East Kilbride, Cumbernauld and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 8852.",
+    "Call Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Livingston, Bathgate, Linlithgow and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 8852.",
   keywords:
-    "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Paisley, mobile tyre fitting East Kilbride",
+    "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Livingston, mobile tyre fitting Bathgate",
 };
 
 interface SeoData {
@@ -65,7 +65,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
       description:
         "Discover all areas covered by Call Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Edinburgh tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Paisley, tyre fitting East Kilbride",
+        "mobile tyre fitting areas, Edinburgh tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Livingston, tyre fitting Bathgate",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };

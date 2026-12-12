@@ -72,31 +72,31 @@ const schema = {
         },
         {
           "@type": "City",
-          name: "Paisley",
+          name: "Livingston",
         },
         {
           "@type": "City",
-          name: "East Kilbride",
+          name: "Bathgate",
         },
         {
           "@type": "City",
-          name: "Cumbernauld",
+          name: "Linlithgow",
         },
         {
           "@type": "City",
-          name: "Hamilton",
+          name: "Broxburn",
         },
         {
           "@type": "City",
-          name: "Motherwell",
+          name: "Dalkeith",
         },
         {
           "@type": "City",
-          name: "Coatbridge",
+          name: "Bonnyrigg",
         },
         {
           "@type": "City",
-          name: "Airdrie",
+          name: "Penicuik",
         },
       ],
       aggregateRating: {

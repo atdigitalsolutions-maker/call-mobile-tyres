@@ -1,4 +1,4 @@
-﻿export interface LocationMicrosite {
+export interface LocationMicrosite {
   slug: string;
   name: string;
   region: "Edinburgh" | "West Lothian" | "Midlothian" | "East Lothian";
@@ -26,12 +26,12 @@ const rawLocations: Array<[string, LocationMicrosite["region"], string, string]>
   ["Inverleith", "Edinburgh", "EH3, EH4", "Inverleith Row, Arboretum Place, B901"],
   ["Portobello", "Edinburgh", "EH15", "Portobello High Street, Sir Harry Lauder Road, A199, A1"],
   ["Joppa", "Edinburgh", "EH15", "Milton Road East, Musselburgh Road, A199, A1"],
-  ["Duddingston", "Edinburgh", "EH15", "Duddingston Road West, Willowbrae Road, A1"],
-  ["Craigmillar", "Edinburgh", "EH16", "Niddrie Mains Road, Duddingston Park South, A6106"],
+  ["DPrestonpans", "Edinburgh", "EH15", "DPrestonpans Road West, Willowbrae Road, A1"],
+  ["Craigmillar", "Edinburgh", "EH16", "Niddrie Mains Road, DPrestonpans Park South, A6106"],
   ["Niddrie", "Edinburgh", "EH16", "Niddrie Mains Road, Wauchope Avenue, A6106"],
   ["Restalrig", "Edinburgh", "EH7", "Restalrig Road, Craigentinny Avenue, A199"],
   ["Meadowbank", "Edinburgh", "EH7", "London Road, Marionville Road, A1"],
-  ["Willowbrae", "Edinburgh", "EH8", "Willowbrae Road, Duddingston Road, A1"],
+  ["Willowbrae", "Edinburgh", "EH8", "Willowbrae Road, DPrestonpans Road, A1"],
   ["Morningside", "Edinburgh", "EH10", "Morningside Road, Comiston Road, A702"],
   ["Bruntsfield", "Edinburgh", "EH10", "Bruntsfield Place, Gilmore Place, A702"],
   ["Marchmont", "Edinburgh", "EH9", "Marchmont Road, Melville Drive, A700"],

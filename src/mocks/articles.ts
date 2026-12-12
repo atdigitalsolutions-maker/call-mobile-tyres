@@ -199,16 +199,16 @@ export const articles: Article[] = [
     image: "https://readdy.ai/api/search-image?query=professional%20mobile%20tyre%20van%20Edinburgh%20Scotland%20technician%20fitting%20tyre%20on%20car%20Scottish%20city%20street%20overcast%20sky%20photorealistic%20cinematic&width=640&height=360&seq=art7&orientation=landscape",
     metaDescription: "Mobile tyre fitting in Edinburgh and across Central Scotland. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
     content: `<h2>Mobile Tyre Fitting Across Edinburgh and Central Scotland</h2>
-<p>Call Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Edinburgh</strong> and the Central Belt of Scotland. We cover all Edinburgh postcodes  -  G1 through to G78  -  plus Paisley, Renfrew, Motherwell, Hamilton, East Kilbride, and the wider Edinburgh & Lothians region.</p>
+<p>Call Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Edinburgh</strong> and the Central Belt of Scotland. We cover all Edinburgh postcodes  -  G1 through to G78  -  plus Livingston, Loanhead, Dalkeith, Broxburn, Bathgate, and the wider Edinburgh & Lothians region.</p>
 <p>Scotland's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked M8 and M74 all contribute to tyre wear and damage. Our Edinburgh team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
 <h2>Edinburgh Tyre Fitting at Your Location</h2>
 <p>We come to your home, your workplace, or your roadside location. Our <strong>Edinburgh mobile tyre service</strong> includes fitting, balancing, and TPMS reset. We stock a full range of tyres suitable for Scotland's conditions, including all-season tyres that perform well in wet and light wintry conditions.</p>
-<p>Popular areas we serve include Edinburgh city centre, West End, East End, Southside, Bearsden, Milngavie, Clarkston, and Rutherglen. We also cover Edinburgh, Stirling, and Perth for pre-booked appointments.</p>
+<p>Popular areas we serve include Edinburgh city centre, West End, East End, Southside, North Berwick, Dunbar, Clarkston, and Tranent. We also cover Edinburgh, Stirling, and Perth for pre-booked appointments.</p>
 <h2>Book Your Edinburgh Mobile Tyre Fitting</h2>
 <p>Call our freephone line to schedule your <strong>Edinburgh tyre fitting</strong>. Same-day service available across central Edinburgh. We operate 7 days a week, 7am - 9pm.</p>
 <ul>
   <li>All Edinburgh G postcodes covered</li>
-  <li>Paisley, Motherwell, Hamilton also served</li>
+  <li>Livingston, Dalkeith, Broxburn also served</li>
   <li>All-season tyres available for Scottish conditions</li>
   <li>7-day service, emergency response available</li>
 </ul>`
@@ -1005,24 +1005,24 @@ export const articles: Article[] = [
   },
   {
     id: "38",
-    slug: "mobile-tyre-fitting-motherwell",
-    title: "Mobile Tyre Fitting Motherwell: Tyre Service Across Lanarkshire",
-    excerpt: "Call Mobile Tyres covers Motherwell, Hamilton and North Lanarkshire with fast mobile tyre fitting. All brands, same-day service, at your door.",
+    slug: "mobile-tyre-fitting-Dalkeith",
+    title: "Mobile Tyre Fitting Dalkeith: Tyre Service Across Lanarkshire",
+    excerpt: "Call Mobile Tyres covers Dalkeith, Broxburn and North Lanarkshire with fast mobile tyre fitting. All brands, same-day service, at your door.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Motherwell", "tyre fitting Motherwell", "Lanarkshire mobile tyres", "Hamilton tyre service"],
+    keywords: ["mobile tyre fitting Dalkeith", "tyre fitting Dalkeith", "Lanarkshire mobile tyres", "Broxburn tyre service"],
     author: "Call Mobile Tyres",
     publishedAt: "2026-01-26",
     readTime: 4,
-    image: "https://readdy.ai/api/search-image?query=mobile%20tyre%20van%20Motherwell%20Lanarkshire%20Scotland%20technician%20replacing%20tyre%20residential%20street%20photorealistic%20overcast%20UK%20sky&width=640&height=360&seq=art38&orientation=landscape",
-    metaDescription: "Mobile tyre fitting in Motherwell, Hamilton and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
-    content: `<h2>Mobile Tyre Fitting Across Motherwell and Lanarkshire</h2>
-<p><a href="/">Call Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Motherwell</strong> and throughout North and South Lanarkshire. We cover Motherwell ML postcodes, Wishaw, Bellshill, Hamilton, East Kilbride, Coatbridge, Airdrie, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
+    image: "https://readdy.ai/api/search-image?query=mobile%20tyre%20van%20Dalkeith%20Lanarkshire%20Scotland%20technician%20replacing%20tyre%20residential%20street%20photorealistic%20overcast%20UK%20sky&width=640&height=360&seq=art38&orientation=landscape",
+    metaDescription: "Mobile tyre fitting in Dalkeith, Broxburn and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
+    content: `<h2>Mobile Tyre Fitting Across Dalkeith and Lanarkshire</h2>
+<p><a href="/">Call Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Dalkeith</strong> and throughout North and South Lanarkshire. We cover Dalkeith ML postcodes, Wishaw, Gorebridge, Broxburn, Bathgate, Bonnyrigg, Penicuik, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
 <p>Lanarkshire's dense road network  -  including the M74, M8, A725 and A721  -  carries enormous volumes of traffic daily, leading to higher-than-average tyre wear and damage. Whether you need tyres at your home, business, or at the roadside, we'll get to you fast. Check our reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Book Lanarkshire Mobile Tyre Fitting</h2>
-<p>Call us for <strong>Motherwell mobile tyre fitting</strong>  -  same-day availability across Lanarkshire. We stock all brands from premium Michelins to trusted budgets. Every fitting includes balancing, TPMS reset, and free old tyre disposal.</p>
+<p>Call us for <strong>Dalkeith mobile tyre fitting</strong>  -  same-day availability across Lanarkshire. We stock all brands from premium Michelins to trusted budgets. Every fitting includes balancing, TPMS reset, and free old tyre disposal.</p>
 <ul>
   <li>All Lanarkshire ML postcodes covered</li>
-  <li>Hamilton, East Kilbride, Coatbridge served</li>
+  <li>Broxburn, Bathgate, Bonnyrigg served</li>
   <li>M74/M8 corridor emergency response</li>
   <li>Fleet contracts available for businesses</li>
 </ul>`
@@ -1030,22 +1030,22 @@ export const articles: Article[] = [
   {
     id: "39",
     slug: "mobile-tyre-fitting-east-kilbride",
-    title: "Mobile Tyre Fitting East Kilbride: Fast Service in South Lanarkshire",
-    excerpt: "Professional mobile tyre fitting throughout East Kilbride and South Lanarkshire. We come to your door  -  home, office or roadside.",
+    title: "Mobile Tyre Fitting Bathgate: Fast Service in South Lanarkshire",
+    excerpt: "Professional mobile tyre fitting throughout Bathgate and South Lanarkshire. We come to your door  -  home, office or roadside.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting East Kilbride", "tyre fitting East Kilbride", "South Lanarkshire tyres", "East Kilbride mobile tyres"],
+    keywords: ["mobile tyre fitting Bathgate", "tyre fitting Bathgate", "South Lanarkshire tyres", "Bathgate mobile tyres"],
     author: "Call Mobile Tyres",
     publishedAt: "2026-01-23",
     readTime: 4,
     image: "https://readdy.ai/api/search-image?query=mobile%20tyre%20fitting%20van%20East%20Kilbride%20Scotland%20technician%20working%20car%20modern%20residential%20estate%20photorealistic%20bright%20daylight&width=640&height=360&seq=art39&orientation=landscape",
-    metaDescription: "Mobile tyre fitting in East Kilbride and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
-    content: `<h2>Mobile Tyre Fitting in East Kilbride</h2>
-<p><a href="/">Call Mobile Tyres</a> provides professional <strong>mobile tyre fitting in East Kilbride</strong>  -  Scotland's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and East Kilbride Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
-<p>East Kilbride's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
-<h2>Book Your East Kilbride Tyre Fitting</h2>
-<p>Call for same-day <strong>East Kilbride mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
+    metaDescription: "Mobile tyre fitting in Bathgate and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
+    content: `<h2>Mobile Tyre Fitting in Bathgate</h2>
+<p><a href="/">Call Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Bathgate</strong>  -  Scotland's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and Bathgate Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
+<p>Bathgate's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
+<h2>Book Your Bathgate Tyre Fitting</h2>
+<p>Call for same-day <strong>Bathgate mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
 <ul>
-  <li>All East Kilbride G74/G75 covered</li>
+  <li>All Bathgate G74/G75 covered</li>
   <li>Under 2-hour response across town</li>
   <li>All major and budget brands</li>
   <li>Free disposal of old tyres</li>

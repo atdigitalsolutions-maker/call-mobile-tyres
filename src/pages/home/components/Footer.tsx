@@ -9,10 +9,10 @@ const footerLinks = {
   ],
   Coverage: [
     { label: "Edinburgh City Centre", href: "/areas/Edinburgh-city-centre" },
-    { label: "Paisley", href: "/areas/paisley" },
-    { label: "East Kilbride", href: "/areas/east-kilbride" },
-    { label: "Cumbernauld", href: "/areas/cumbernauld" },
-    { label: "Hamilton", href: "/areas/hamilton" },
+    { label: "Livingston", href: "/areas/Livingston" },
+    { label: "Bathgate", href: "/areas/east-kilbride" },
+    { label: "Linlithgow", href: "/areas/Linlithgow" },
+    { label: "Broxburn", href: "/areas/Broxburn" },
     { label: "All Edinburgh Areas", href: "/areas" },
   ],
   Company: [
