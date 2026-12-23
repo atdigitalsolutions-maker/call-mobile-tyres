@@ -71,7 +71,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Alistair MacLeod" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
+            "reviewBody": "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Call and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
             "datePublished": "2026-07-26"
           },
           {
@@ -85,7 +85,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Pauline O'Donnell" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
+            "reviewBody": "Third time using Call now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
             "datePublished": "2026-05-22"
           }
         ],

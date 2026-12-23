@@ -4,7 +4,7 @@ const googleReviews = [
     location: "Dennistoun, Edinburgh",
     rating: 5,
     date: "2 weeks ago",
-    text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional - had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
+    text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Call and they were with me in under an hour. The lad was dead professional - had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
     initials: "AM",
   },
   {
@@ -20,7 +20,7 @@ const googleReviews = [
     location: "Pollokshields, Edinburgh",
     rating: 5,
     date: "3 weeks ago",
-    text: "Runs a small courier business with 4 vans. Slick handles all our tyre work now - they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
+    text: "Runs a small courier business with 4 vans. Call handles all our tyre work now - they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
     initials: "RS",
   },
   {
@@ -44,7 +44,7 @@ const googleReviews = [
     location: "Partick, Edinburgh",
     rating: 5,
     date: "3 months ago",
-    text: "Third time using Slick now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in Partick. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
+    text: "Third time using Call now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in Partick. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
     initials: "PO",
   },
 ];
