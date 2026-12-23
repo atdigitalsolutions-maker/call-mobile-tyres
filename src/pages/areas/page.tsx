@@ -26,11 +26,7 @@ export default function AreasPage() {
       {/* Hero */}
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
-          <img
-            src="https://readdy.ai/api/search-image?query=Aerial%20view%20of%20Edinburgh%20and%20surrounding%20areas%20Scotland%2C%20motorway%20network%20connecting%20suburbs%20and%20towns%2C%20green%20landscape%20with%20urban%20sprawl%2C%20daytime%20aerial%20photography%2C%20muted%20earth%20tones%2C%20clean%20professional%20style%2C%20Scottish%20central%20belt%20geography%2C%20natural%20lighting%2C%20city%20and%20countryside%20blend&width=1000&height=357&seq=areashero&orientation=landscape"
-            alt="Edinburgh coverage area map aerial view"
-            className="w-full h-full object-cover"
-          />
+          <span className="font-extrabold text-xl text-white">Call <span className="text-amber-400">Mobile Tyres</span></span>
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-gray-950/80 via-gray-950/90 to-gray-950" />
         <div className="relative max-w-7xl mx-auto px-6 md:px-10">

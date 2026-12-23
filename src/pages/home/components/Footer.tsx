@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const footerLinks = {
   Services: [
     { label: "Emergency Fitting", href: "/#services" },
@@ -8,128 +10,72 @@ const footerLinks = {
     { label: "Fleet & Commercial", href: "/#services" },
   ],
   Coverage: [
-    { label: "Edinburgh City Centre", href: "/areas/Edinburgh-city-centre" },
-    { label: "Livingston", href: "/areas/Livingston" },
-    { label: "Bathgate", href: "/areas/east-kilbride" },
-    { label: "Linlithgow", href: "/areas/Linlithgow" },
-    { label: "Broxburn", href: "/areas/Broxburn" },
+    { label: "Edinburgh City Centre", href: "/mobile-tyre-fitting-edinburgh-city-centre" },
+    { label: "Livingston", href: "/mobile-tyre-fitting-livingston" },
+    { label: "Bathgate", href: "/mobile-tyre-fitting-bathgate" },
+    { label: "Linlithgow", href: "/mobile-tyre-fitting-linlithgow" },
+    { label: "Broxburn", href: "/mobile-tyre-fitting-broxburn" },
     { label: "All Edinburgh Areas", href: "/areas" },
   ],
   Company: [
-    { label: "Our Locations", href: "/locations" },
-    { label: "Coverage Areas", href: "/areas" },
-    { label: "Articles", href: "/articles" },
-    { label: "Contact", href: "/contact" },
-    { label: "Why Choose Us", href: "/#whyus" },
-    { label: "Pricing", href: "/#pricing" },
+    { label: "All 100 Locations", href: "/areas" },
+    { label: "24/7 Emergency Call-Out", href: "tel:01313818852" },
   ],
 };
 
-const citationLinks = [
-  {
-    label: "Google Business",
-    href: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
-  },
-  {
-    label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61571859642813",
-  },
-];
-
 export default function Footer() {
   return (
-    <footer className="w-full bg-slate-950 pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 pb-12 border-b border-white/10">
-          {/* Left */}
-          <div>
-            <div className="flex items-center gap-2 mb-5">
-              <div className="w-8 h-8 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full">
-                <i className="ri-car-line text-white text-base"></i>
-              </div>
-              <span className="text-lg font-bold text-white">
-                Call<span className="text-amber-400">Mobile</span>Tyres
+    <footer className="bg-slate-950 text-slate-300 border-t border-slate-800">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+          <div className="lg:col-span-2 space-y-4">
+            <Link to="/" className="inline-flex items-center gap-2 font-extrabold text-2xl text-white tracking-tight">
+              <span>
+                Call <span className="text-amber-400">Mobile Tyres</span>
               </span>
-            </div>
-            <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you - home,
-              office or roadside. Fast, reliable and fully insured.
+            </Link>
+            <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
+              24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal across Edinburgh &amp; The Lothians. We come directly to your home, workplace, or roadside.
             </p>
-
-            <div className="flex flex-col gap-3">
-              
+            <div className="text-sm text-slate-300 space-y-1 pt-1">
+              <p className="font-semibold text-white">Call Mobile Tyres</p>
+              <p>66 Dumbryden Gardens, Edinburgh, EH14 2NU</p>
+              <p>
+                24/7 Dispatch:{" "}
+                <a href="tel:01313818852" className="text-amber-400 font-bold hover:underline">
+                  0131 381 8852
+                </a>
+              </p>
             </div>
           </div>
 
-          {/* Right links */}
-          <div className="grid grid-cols-3 gap-6">
-            {Object.entries(footerLinks).map(([heading, links]) => (
-              <div key={heading}>
-                <p className="text-white text-xs font-semibold tracking-widest uppercase mb-5">
-                  {heading}
-                </p>
-                <ul className="flex flex-col gap-3">
-                  {links.map((link) => (
-                    <li key={link.label}>
-                      <a
-                        href={link.href}
-                        className="text-gray-400 hover:text-amber-300 text-sm transition-colors cursor-pointer"
-                      >
-                        {link.label}
+          {Object.entries(footerLinks).map(([heading, links]) => (
+            <div key={heading}>
+              <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-4">
+                {heading}
+              </h3>
+              <ul className="space-y-2.5 text-sm">
+                {links.map((item) => (
+                  <li key={item.label}>
+                    {item.href.startsWith("tel:") ? (
+                      <a href={item.href} className="text-slate-400 hover:text-white transition">
+                        {item.label}
                       </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+                    ) : (
+                      <Link to={item.href} className="text-slate-400 hover:text-white transition">
+                        {item.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
 
-        {/* Bottom bar */}
-        <div className="flex flex-col items-center gap-4 pt-8">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
-            <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Call Mobile Tyres. All rights reserved.
-            </p>
-            <div className="flex items-center gap-5">
-              <a
-                href="https://www.facebook.com/profile.php?id=61571859642813"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
-                aria-label="Facebook"
-              >
-                <i className="ri-facebook-fill"></i>
-              </a>
-              <a
-                href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
-                aria-label="Google Maps"
-              >
-                <i className="ri-map-pin-fill"></i>
-              </a>
-            </div>
-          </div>
-
-          {/* Subtle citations */}
-          <nav
-            aria-label="Business listings"
-            className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1"
-          >
-            {citationLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="text-gray-600 text-xs hover:text-gray-300 transition-colors cursor-pointer whitespace-nowrap"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
+        <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; {new Date().getFullYear()} Call Mobile Tyres. All rights reserved.</p>
+          <p>66 Dumbryden Gardens, Edinburgh, EH14 2NU | Tel: 0131 381 8852</p>
         </div>
       </div>
     </footer>

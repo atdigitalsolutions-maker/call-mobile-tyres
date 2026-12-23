@@ -31,11 +31,7 @@ export default function ArticlesPage() {
       {/* Hero */}
       <section className="relative w-full bg-slate-950 pt-32 pb-16 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <img
-            src="https://readdy.ai/api/search-image?query=UK%20road%20motorway%20aerial%20view%20night%20city%20lights%20motion%20blur%20tyres%20vehicles%20cinematic%20dark%20moody%20photorealistic&width=1000&height=357&seq=artherob&orientation=landscape"
-            alt="Mobile tyre fitting articles and guides"
-            className="w-full h-full object-cover object-top"
-          />
+          <span className="font-extrabold text-xl text-white">Call <span className="text-amber-400">Mobile Tyres</span></span>
         </div>
         <div className="relative max-w-7xl mx-auto px-6 md:px-10 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
