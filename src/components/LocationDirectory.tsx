@@ -36,6 +36,7 @@ export default function LocationDirectory() {
           ))}
         </div>
       <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-gray-400"><Link to="/about" className="hover:text-white">About Us</Link><Link to="/recent-jobs" className="hover:text-white">Recent Local Jobs</Link><Link to="/guides" className="hover:text-white">Tyre Guides</Link><Link to="/tools/tyre-size-calculator" className="hover:text-white">Tyre Size Calculator</Link><Link to="/areas" className="hover:text-white">All 100 Areas</Link><Link to="/privacy-policy" className="hover:text-white">Privacy Policy</Link><Link to="/terms" className="hover:text-white">Terms of Service</Link></div>
+        <div className="mt-12 pt-8 border-t border-gray-800 text-center space-y-2"><p className="text-white font-bold text-base">Call Mobile Tyres</p><p className="text-gray-300 text-sm">66 Dumbryden Gardens, Edinburgh, EH14 2NU | Tel: <a href="tel:01313818852" className="text-blue-400 font-semibold hover:underline">0131 381 8852</a> | <a href="https://callmobiletyres.co.uk" className="text-gray-400 hover:text-white">callmobiletyres.co.uk</a></p></div>
         </div>
     </section>
   );

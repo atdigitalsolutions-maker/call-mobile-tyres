@@ -340,7 +340,7 @@ export default function AreaPage() {
                 <div className="flex flex-col gap-3">
                   <div className="flex items-start gap-2 text-sm text-gray-600">
                     <i className="ri-map-pin-line text-amber-400 mt-0.5"></i>
-                    <span>24/7 Mobile Service - Edinburgh & The Lothians</span>
+                    <span>Call Mobile Tyres, 66 Dumbryden Gardens, Edinburgh, EH14 2NU</span>
                   </div>
                 </div>
               </div>

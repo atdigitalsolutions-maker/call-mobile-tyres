@@ -62,7 +62,7 @@ export default function LocationMicrosite() {
             Call <span className="text-amber-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01313818852"
+            href="tel:0131 381 8852"
             className="bg-amber-500 text-slate-950 hover:bg-amber-400 text-white font-bold px-4 py-2 rounded-full text-sm sm:text-base"
           >
             Call 24/7: 0131 381 8852
@@ -86,7 +86,7 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313818852"
+            href="tel:0131 381 8852"
             className="bg-amber-500 text-slate-950 hover:bg-amber-400 text-white font-bold px-8 py-4 rounded-full text-lg"
           >
             Call Now: 0131 381 8852

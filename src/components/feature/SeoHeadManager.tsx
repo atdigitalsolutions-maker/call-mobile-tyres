@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Edinburgh Depot | Call Mobile Tyres",
       description:
-        "Visit Call Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service - Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Call Mobile Tyres at our Edinburgh depot on Call Mobile Tyres, 66 Dumbryden Gardens, Edinburgh, EH14 2NU. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Edinburgh depot, tyre shop Edinburgh, Call Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,
